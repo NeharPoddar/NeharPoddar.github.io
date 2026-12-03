@@ -29,7 +29,7 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 <div class="pub-list">
 
 <div class="pub">
-  <img class="pub-thumb" src="/images/recovery-hardware.jpg" alt="">
+  <img class="pub-thumb fit" src="/images/recovery-hardware.jpg" alt="">
   <div class="pub-body">
     <div class="pub-title">Embedding Classical Balance Control Principles in Reinforcement Learning for Humanoid Recovery</div>
     <div class="pub-authors"><strong>N. Poddar</strong>, S. McCrory, L. Penco, G. Clark, H. E. Sevil, R. Griffin</div>
@@ -43,7 +43,7 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 </div>
 
 <div class="pub">
-  <img class="pub-thumb" src="/images/alex-crossing-arms.jpg" alt="">
+  <img class="pub-thumb fit" src="/images/alex-torso.webp" alt="">
   <div class="pub-body">
     <div class="pub-title">Bounce Back: Perception-Guided Recovery for Unmodified Humanoid Policies</div>
     <div class="pub-authors"><strong>N. Poddar</strong> et al.</div>
@@ -53,7 +53,7 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 </div>
 
 <div class="pub">
-  <img class="pub-thumb" src="/images/unitree-g1.jpg" alt="">
+  <img class="pub-thumb" src="/images/thumb-handoff.jpg" alt="">
   <div class="pub-body">
     <div class="pub-title">HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers</div>
     <div class="pub-authors">L. Yang, J. Li, <strong>N. Poddar</strong>, et al.</div>
@@ -64,7 +64,7 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 </div>
 
 <div class="pub">
-  <div class="pub-thumb-spacer"></div>
+  <img class="pub-thumb" src="/images/thumb-pathplanning.jpg" alt="">
   <div class="pub-body">
     <div class="pub-title">Accelerating Classical Path Planning via Learned Search Space Reduction</div>
     <div class="pub-authors"><strong>N. Poddar</strong>, B. Mishra, G. Clark, H. E. Sevil, R. Griffin</div>
@@ -75,7 +75,7 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 </div>
 
 <div class="pub">
-  <div class="pub-thumb-spacer"></div>
+  <img class="pub-thumb fit" src="/images/thumb-footstep.jpg" alt="">
   <div class="pub-body">
     <div class="pub-title">Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots</div>
     <div class="pub-authors">L. Penco, B. Park, S. Fasano, <strong>N. Poddar</strong>, et al.</div>
@@ -90,22 +90,31 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 ## Experience
 
 <div class="entry">
-  <img class="entry-thumb" src="/images/alex-crane-kick.jpg" alt="Alex humanoid robot">
+  <img class="entry-thumb" src="/images/alex-kick.webp" alt="Alex humanoid robot">
   <div class="entry-body">
     <div class="entry-title">PhD Researcher</div>
     <div class="entry-org">IHMC / University of West Florida</div>
     <div class="entry-meta"><span class="mono">Jan 2024 – present</span></div>
-    <p>Humanoid balance and recovery with RL, classical control and perception. Advisor: Prof. Robert Griffin.</p>
+    <ul>
+      <li>Humanoid balance and recovery with RL, classical control and perception. Advisor: Prof. Robert Griffin.</li>
+      <li>Built a single proprioceptive policy for push recovery, stepping and stand-up, run on the Unitree H1-2 without tuning.</li>
+      <li>Developing recovery that uses 3D occupancy perception to find nearby walls and tables.</li>
+    </ul>
   </div>
 </div>
 
 <div class="entry">
-  <img class="entry-thumb" src="/images/roxo.jpeg" alt="FedEx ROXO robot">
+  <img class="entry-thumb" src="/images/roxo-trim.jpg" alt="FedEx ROXO robot">
   <div class="entry-body">
     <div class="entry-title">Research Engineer</div>
     <div class="entry-org">DEKA Research and Development</div>
     <div class="entry-meta"><span class="mono">Jan 2021 – Jan 2024</span></div>
-    <p>3D perception and sensor calibration for FedEx ROXO; learning for medical devices.</p>
+    <ul>
+      <li>Fused LiDAR, radar and cameras into occupancy and drivability maps for FedEx ROXO.</li>
+      <li>Deployed semantic segmentation and scene-text recognition on a production platform.</li>
+      <li>Cut sensor calibration time from 60 minutes to 3.</li>
+      <li>Worked on insulin modeling and vision-based infusion monitoring for medical devices.</li>
+    </ul>
   </div>
 </div>
 
@@ -115,7 +124,10 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
     <div class="entry-title">ML Research Assistant</div>
     <div class="entry-org">Northeastern University</div>
     <div class="entry-meta"><span class="mono">Jan 2020 – May 2020</span></div>
-    <p>MRI classification and segmentation.</p>
+    <ul>
+      <li>Classified Alzheimer's disease from MRI with SVMs (83% cross-validated accuracy).</li>
+      <li>Built a 3D U-Net for brain-region segmentation.</li>
+    </ul>
   </div>
 </div>
 
@@ -138,19 +150,23 @@ I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the Univ
 
 <div class="gallery">
   <figure>
-    <img src="/images/alex-crossing-arms.jpg" alt="Alex, IHMC humanoid, dynamic pose" style="object-position: 50% 12%;">
+    <img src="/images/alex-arms.webp" alt="Alex, IHMC">
     <figcaption>Alex, IHMC</figcaption>
   </figure>
   <figure>
-    <img src="/images/h1-2-full.webp" alt="Unitree H1-2">
+    <img src="/images/h1-2-new.jpg" alt="Unitree H1-2">
     <figcaption>Unitree H1-2</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/g1-new.jpg" alt="Unitree G1">
+    <figcaption>Unitree G1</figcaption>
   </figure>
   <figure>
     <img src="/images/go2-profile.jpeg" alt="Unitree Go2">
     <figcaption>Unitree Go2</figcaption>
   </figure>
   <figure>
-    <img src="/images/roxo.jpeg" alt="FedEx ROXO">
+    <img src="/images/roxo-trim.jpg" alt="FedEx ROXO, DEKA">
     <figcaption>FedEx ROXO, DEKA</figcaption>
   </figure>
 </div>

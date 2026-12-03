@@ -27,7 +27,7 @@ One policy covers ankle and hip balancing, corrective stepping and multi-contact
 
 ## Poster
 
-<a id="poster" href="/files/humanoids2026-poster.pdf"><img class="wide" src="/images/humanoids2026-poster.jpg" alt="Conference poster summarizing method, training setup and results"></a>
+<a id="poster" href="/files/humanoids2026-poster.pdf"><img class="poster-img" src="/images/humanoids2026-poster.jpg" alt="Conference poster summarizing method, training setup and results"></a>
 
 ## BibTeX
 

@@ -20,52 +20,46 @@ redirect_from:
   <a href="mailto:poddar.nehar@gmail.com">Email</a><span class="sep">·</span><a href="https://linkedin.com/in/neharpoddar">LinkedIn</a><span class="sep">·</span><a href="https://scholar.google.com/citations?user=sEJbLWwAAAAJ&hl=en">Google Scholar</a><span class="sep">·</span><a href="https://github.com/NeharPoddar">GitHub</a><span class="sep">·</span><a href="https://robots.ihmc.us/">Lab</a><span class="sep">·</span><a href="/files/NeharPoddar_CV.pdf">CV (PDF)</a>
 </p>
 
-I am a PhD researcher at the <strong><a href="https://robots.ihmc.us/">Institute for Human &amp; Machine Cognition (IHMC)</a></strong> and the <strong>University of West Florida</strong>, working at the intersection of reinforcement learning, classical control, and perception. My research explores how humanoid robots can maintain balance, recover from failure, exploit useful contacts in their environment, and return to purposeful behavior.
+I am a PhD researcher at <a href="https://robots.ihmc.us/">IHMC</a> and the University of West Florida. I study how humanoids can use their balance state and surroundings to stay upright, recover and resume their task. Previously, I built 3D perception at <a href="https://www.dekaresearch.com/">DEKA</a>.
 
-I combine physically meaningful representations of balance and contact with reinforcement learning and perception to build robots that reason about their own bodies and interact intelligently with the physical world. Before my PhD, I was a Research Engineer at <strong><a href="https://www.dekaresearch.com/">DEKA Research &amp; Development</a></strong>, building perception and calibration systems for FedEx's autonomous delivery robot, ROXO.
+<p class="news"><strong>At Humanoids 2026:</strong> I'm presenting our work on humanoid recovery. <a href="/humanoid-recovery/">See the project →</a></p>
 
-## Research
-
-Humanoid robots operate where unexpected events are unavoidable: disturbances, falls, and unplanned contact are the norm, not the exception. My work asks how a robot can use learning, physical structure, and its environment to stay capable when things go wrong, across three areas:
-
-- <strong>Physics-embedded RL:</strong> capture point, centroidal momentum, and contact stability shape rewards and critic inputs, not just raw observations.
-- <strong>Environment-assisted recovery:</strong> perception-guided policies that brace against walls and tables when balance alone isn't enough.
-- <strong>Composable behavior:</strong> specialized skills combined into one system that walks, recovers, and resumes its task, without hand-designed mode switches.
-
-## Selected Publications
+## Publications
 
 <div class="pub-list">
 
 <div class="pub">
-  <img class="pub-thumb" src="/images/alex-crossing-arms.jpg" alt="Alex humanoid robot" style="object-position: 50% 18%;">
-  <div class="pub-body">
-    <div class="pub-title">Bounce Back: Perception-Guided, Environment-Assisted Humanoid Skill Resumption</div>
-    <div class="pub-venue"><span class="tag">Work in progress</span>in preparation, target: IEEE Robotics and Automation Letters (RA-L), 2027</div>
-    <div class="pub-authors">N. Poddar et al.</div>
-    <p class="pub-desc">A perception-guided framework for humanoid recovery that combines walking, get-up, and environment-assisted bracing. Specialized behaviors are warm-started into trainable experts and recombined through a learned policy conditioned on a robot-centric 3D occupancy representation, allowing the robot to detect and transiently brace against nearby surfaces during recovery.</p>
-  </div>
-</div>
-
-<div class="pub">
-  <img class="pub-thumb" src="/images/unitree-g1.jpg" alt="Unitree G1 humanoid robot" style="object-position: 50% 20%;">
-  <div class="pub-body">
-    <div class="pub-title">HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers</div>
-    <div class="pub-venue"><span class="tag">Under review</span>CoRL 2026 submission</div>
-    <div class="pub-authors">L. Yang, J. Li, N. Poddar, Y. Hou, G. Huh, R. Griffin, G. Gkioxari, A. D. Ames</div>
-    <p class="pub-desc">Distills complementary teacher policies into a single agentic whole-body controller for task-space humanoid manipulation.</p>
-  </div>
-</div>
-
-<div class="pub">
-  <img class="pub-thumb" src="/images/h1-2-full.webp" alt="Unitree H1-2 humanoid robot" style="object-position: 50% 10%;">
+  <img class="pub-thumb" src="/images/recovery-hardware.jpg" alt="">
   <div class="pub-body">
     <div class="pub-title">Embedding Classical Balance Control Principles in Reinforcement Learning for Humanoid Recovery</div>
-    <div class="pub-venue"><span class="tag">Submitted</span>IEEE-RAS International Conference on Humanoid Robots (Humanoids), 2026 · <a href="https://arxiv.org/abs/2603.08619">arXiv</a></div>
-    <div class="pub-authors">N. Poddar et al.</div>
-    <p class="pub-desc">A reinforcement-learning framework that embeds capture point, center-of-mass state, and centroidal momentum into privileged critic inputs and physics-guided rewards. The learned policy spans disturbance rejection through multi-contact stand-up recovery on the Unitree H1-2. The policy achieved <strong>93.4%</strong> recovery success across <strong>10,000 trials</strong>, with validation through MuJoCo sim-to-sim testing and zero-shot hardware deployment.</p>
-    <video controls preload="none">
+    <div class="pub-authors"><strong>N. Poddar</strong>, S. McCrory, L. Penco, G. Clark, H. E. Sevil, R. Griffin</div>
+    <div class="pub-venue"><span class="tag">Humanoids 2026</span>IEEE-RAS International Conference on Humanoid Robots</div>
+    <p class="pub-desc">One proprioceptive policy for push recovery, stepping and stand-up. 93.4% recovery in 10,000 simulated trials; 10/10 hardware stand-ups.</p>
+    <div class="pub-links"><a href="/humanoid-recovery/">Website</a><a href="https://arxiv.org/abs/2603.08619">Paper</a><a href="/humanoid-recovery/#video">Video</a><a href="/files/humanoids2026-poster.pdf">Poster</a></div>
+    <video controls preload="none" poster="/images/recovery-hardware.jpg">
       <source src="/files/iros2026-video.mp4" type="video/mp4">
     </video>
+  </div>
+</div>
+
+<div class="pub">
+  <img class="pub-thumb" src="/images/alex-crossing-arms.jpg" alt="">
+  <div class="pub-body">
+    <div class="pub-title">Bounce Back: Perception-Guided Recovery for Unmodified Humanoid Policies</div>
+    <div class="pub-authors"><strong>N. Poddar</strong> et al.</div>
+    <div class="pub-venue"><span class="tag">Under review</span>RSS 2027</div>
+    <p class="pub-desc">A recovery layer that predicts falls, braces against nearby surfaces and hands control back to the task.</p>
+  </div>
+</div>
+
+<div class="pub">
+  <img class="pub-thumb" src="/images/unitree-g1.jpg" alt="">
+  <div class="pub-body">
+    <div class="pub-title">HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers</div>
+    <div class="pub-authors">L. Yang, J. Li, <strong>N. Poddar</strong>, et al.</div>
+    <div class="pub-venue"><span class="tag">Under review</span>ICRA 2027</div>
+    <p class="pub-desc">Complementary teachers distilled into one whole-body controller.</p>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2606.06493">Paper</a></div>
   </div>
 </div>
 
@@ -73,9 +67,10 @@ Humanoid robots operate where unexpected events are unavoidable: disturbances, f
   <div class="pub-thumb-spacer"></div>
   <div class="pub-body">
     <div class="pub-title">Accelerating Classical Path Planning via Learned Search Space Reduction</div>
-    <div class="pub-venue">AIAA SciTech Forum, 2026 · <strong>Nominated for Best Student Paper</strong> · <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2026-1997">AIAA Arc</a></div>
-    <div class="pub-authors">N. Poddar, B. Mishra, G. Clark, H. E. Sevil, R. Griffin</div>
-    <p class="pub-desc">A learned model reduces the search space explored by classical planners such as A* and RRT, focusing computation on regions more likely to contain high-quality solutions while maintaining solution quality.</p>
+    <div class="pub-authors"><strong>N. Poddar</strong>, B. Mishra, G. Clark, H. E. Sevil, R. Griffin</div>
+    <div class="pub-venue">AIAA SciTech 2026 · Best Student Paper Nominee</div>
+    <p class="pub-desc">Learned search-space reduction for A* and RRT.</p>
+    <div class="pub-links"><a href="https://arc.aiaa.org/doi/abs/10.2514/6.2026-1997">Paper</a></div>
   </div>
 </div>
 
@@ -83,64 +78,44 @@ Humanoid robots operate where unexpected events are unavoidable: disturbances, f
   <div class="pub-thumb-spacer"></div>
   <div class="pub-body">
     <div class="pub-title">Anticipatory and Adaptive Footstep Streaming for Teleoperated Bipedal Robots</div>
-    <div class="pub-venue">IEEE-RAS Humanoids, 2025 · <a href="https://arxiv.org/abs/2508.11802">arXiv</a> · <a href="https://ieeexplore.ieee.org/abstract/document/11203044/">IEEE Xplore</a> · <a href="https://youtu.be/E_X6ol7BoyQ">Video</a></div>
-    <div class="pub-authors">L. Penco, B. Park, S. Fasano, N. Poddar, S. McCrory, N. Kitchel, T. Bialek, D. Anderson, D. Calvert, R. Griffin</div>
-    <p class="pub-desc">A footstep-streaming system that anticipates operator motion and adapts footsteps for teleoperated bipedal locomotion over uneven terrain, validated on the Nadia humanoid robot.</p>
+    <div class="pub-authors">L. Penco, B. Park, S. Fasano, <strong>N. Poddar</strong>, et al.</div>
+    <div class="pub-venue">IEEE-RAS Humanoids 2025</div>
+    <p class="pub-desc">Anticipates operator motion to stream footsteps over uneven terrain.</p>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2508.11802">Paper</a><a href="https://youtu.be/E_X6ol7BoyQ">Video</a></div>
   </div>
 </div>
 
 </div>
-
-<p class="small"><a href="https://scholar.google.com/citations?user=sEJbLWwAAAAJ&hl=en">Full list on Google Scholar →</a></p>
 
 ## Experience
 
 <div class="entry">
-  <img class="entry-thumb" src="/images/alex-crane-kick.jpg" alt="Alex, IHMC humanoid robot" style="object-position: 50% 8%;">
+  <img class="entry-thumb" src="/images/alex-crane-kick.jpg" alt="Alex humanoid robot">
   <div class="entry-body">
     <div class="entry-title">PhD Researcher</div>
     <div class="entry-org">IHMC / University of West Florida</div>
-    <div class="entry-meta"><span class="mono">Jan 2024 – present</span> · Advisor: Prof. Robert Griffin</div>
-    <ul>
-      <li>Developing learning-based methods for humanoid balance, recovery, locomotion, and environmental interaction.</li>
-      <li>Built a physics-informed asymmetric actor–critic framework incorporating capture point, center-of-mass dynamics, and centroidal momentum as privileged training signals.</li>
-      <li>Developed perception-guided recovery using walking, get-up, and environment-assisted bracing behaviors conditioned on 3D environmental representations.</li>
-      <li>Achieved <strong>93.4%</strong> recovery success across <strong>10,000 H1-2 trials</strong>, followed by MuJoCo sim-to-sim validation and zero-shot hardware deployment at 50&nbsp;Hz.</li>
-      <li>Designed controlled ablations to evaluate the contribution of privileged physical information, physics-informed rewards, and curriculum learning.</li>
-      <li>Built custom TensorBoard diagnostics that trace per-layer weight and gradient behavior, tracing intermittent training instability to unbounded growth in a perception network's weights.</li>
-      <li>Diagnosed GPU- and simulation-level training failures (CUDA graph capture, driver-level watchdog timeouts) in a large-scale parallel Isaac Lab / Newton-MuJoCo simulation pipeline, and tuned multi-contact collision solver parameters for realistic humanoid contact.</li>
-      <li>Working across reinforcement learning, classical control, whole-body control, perception, contact dynamics, and robot simulation.</li>
-    </ul>
+    <div class="entry-meta"><span class="mono">Jan 2024 – present</span></div>
+    <p>Humanoid balance and recovery with RL, classical control and perception. Advisor: Prof. Robert Griffin.</p>
   </div>
 </div>
 
 <div class="entry">
-  <img class="entry-thumb" src="/images/roxo.jpeg" alt="FedEx ROXO delivery robot">
+  <img class="entry-thumb" src="/images/roxo.jpeg" alt="FedEx ROXO robot">
   <div class="entry-body">
     <div class="entry-title">Research Engineer</div>
-    <div class="entry-org">DEKA Research and Development Corp.</div>
+    <div class="entry-org">DEKA Research and Development</div>
     <div class="entry-meta"><span class="mono">Jan 2021 – Jan 2024</span></div>
-    <ul>
-      <li>Built multimodal perception systems combining LiDAR, radar, stereo cameras, and monocular cameras into unified 3D occupancy and drivability representations for FedEx's autonomous delivery robot, ROXO.</li>
-      <li>Developed and deployed RGB-D semantic segmentation achieving <strong>84% accuracy</strong> on the production platform.</li>
-      <li>Developed self-attention-based scene-text recognition achieving <strong>94% accuracy</strong>.</li>
-      <li>Implemented RANSAC, PnP, and ICP-based sensor calibration in ROS/C++, reducing setup time from approximately <strong>60 minutes to 3 minutes</strong>.</li>
-      <li>Also contributed to learning-based medical-device systems, including RL for adaptive insulin delivery under partial observability, infusion-pump flow estimation, and vision-based organ-transport monitoring.</li>
-    </ul>
+    <p>3D perception and sensor calibration for FedEx ROXO; learning for medical devices.</p>
   </div>
 </div>
 
 <div class="entry">
-  <img class="entry-thumb" src="/images/brain-mri.jpg" alt="Sagittal brain MRI" title="MRI: Oliver Stollmann, CC BY, via Wikimedia Commons">
+  <img class="entry-thumb" src="/images/brain-mri.jpg" alt="Brain MRI" title="MRI: Oliver Stollmann, CC BY, via Wikimedia Commons">
   <div class="entry-body">
     <div class="entry-title">ML Research Assistant</div>
-    <div class="entry-org">Nano-Medicine Center, Northeastern University</div>
+    <div class="entry-org">Northeastern University</div>
     <div class="entry-meta"><span class="mono">Jan 2020 – May 2020</span></div>
-    <ul>
-      <li>Developed machine-learning methods for whole-brain MRI classification and segmentation.</li>
-      <li>Achieved <strong>83% cross-validated accuracy</strong> for Alzheimer's disease classification using SVMs.</li>
-      <li>Developed a 3D U-Net for brain-region segmentation.</li>
-    </ul>
+    <p>MRI classification and segmentation.</p>
   </div>
 </div>
 
@@ -159,49 +134,27 @@ Humanoid robots operate where unexpected events are unavoidable: disturbances, f
   <div class="edu-date mono">2015 – 2019</div>
 </div>
 
-## Technical Skills
-
-<div class="skills-row"><span class="label">Robotics &amp; Control</span><span>Humanoid locomotion, whole-body control, balance control, multi-contact interaction, contact dynamics, capture-point dynamics, centroidal dynamics, model-based control, sim-to-real</span></div>
-<div class="skills-row"><span class="label">Machine Learning</span><span>Reinforcement learning, PPO, actor–critic methods, physics-informed learning, curriculum learning, deep learning, PyTorch</span></div>
-<div class="skills-row"><span class="label">Perception</span><span>3D occupancy mapping, sensor fusion, semantic segmentation, LiDAR, radar, stereo vision, RGB-D perception</span></div>
-<div class="skills-row"><span class="label">Simulation &amp; Systems</span><span>Isaac Lab, Isaac Sim, MuJoCo, Newton, CUDA graph capture, contact solver tuning, ROS/ROS2, CUDA, Linux</span></div>
-<div class="skills-row"><span class="label">Programming</span><span>Python, C++, MATLAB, Java</span></div>
-
 ## Robotic Platforms
 
 <div class="gallery">
   <figure>
     <img src="/images/alex-crossing-arms.jpg" alt="Alex, IHMC humanoid, dynamic pose" style="object-position: 50% 12%;">
     <figcaption>Alex, IHMC</figcaption>
-    <p class="gallery-desc">Humanoid locomotion, balance, whole-body control, and recovery.</p>
   </figure>
   <figure>
     <img src="/images/h1-2-full.webp" alt="Unitree H1-2">
     <figcaption>Unitree H1-2</figcaption>
-    <p class="gallery-desc">RL-based balance and recovery, multi-contact stand-up, sim-to-sim transfer, and hardware deployment.</p>
   </figure>
   <figure>
     <img src="/images/go2-profile.jpeg" alt="Unitree Go2">
     <figcaption>Unitree Go2</figcaption>
-    <p class="gallery-desc">Learning-based locomotion and robot simulation.</p>
   </figure>
   <figure>
     <img src="/images/roxo.jpeg" alt="FedEx ROXO">
     <figcaption>FedEx ROXO, DEKA</figcaption>
-    <p class="gallery-desc">Multimodal perception, occupancy mapping, calibration, and autonomous navigation.</p>
   </figure>
 </div>
 
 ## Outside the Lab
 
-I play alto saxophone with <a href="https://www.pbcband.org/">PBC Band</a>, a community band in Pensacola. Outside robotics, I enjoy chess, running, hiking, photography, board games, and trying new food.
-
-## Get in Touch
-
-<p class="lead" style="text-align:center;">Interested in humanoid robots, embodied intelligence, or physically grounded learning?</p>
-
-<p style="text-align:center;"><a class="cv-download" href="mailto:poddar.nehar@gmail.com">poddar.nehar@gmail.com</a></p>
-
-<p class="contact-line" style="text-align:center;">
-  <a href="https://linkedin.com/in/neharpoddar">LinkedIn</a><span class="sep">·</span><a href="https://scholar.google.com/citations?user=sEJbLWwAAAAJ&hl=en">Google Scholar</a><span class="sep">·</span><a href="https://github.com/NeharPoddar">GitHub</a>
-</p>
+Alto saxophone with <a href="https://www.pbcband.org/">PBC Band</a>, chess, running, hiking and photography.
